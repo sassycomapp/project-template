@@ -8,7 +8,6 @@ The standard documents every Mybizz project keeps, canonical to this project. Ea
 | `product-requirements-document.md` | What the product does, for whom |
 | `software-requirements-specification.md` | The testable requirements |
 | `globals-contract.md` | The client-side state in `globals.py` |
-| `authoritative-schema.md` | Every data table and column |
 | `custom-component-requirements-matrix.md` | Every custom component and why it is needed |
 | `scaffold-spec.md` | The packages, forms, modules, navigation and startup |
 | `api-specification.md` | Every HTTP endpoint: webhooks and management endpoints |

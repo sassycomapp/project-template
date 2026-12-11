@@ -31,3 +31,6 @@ graphify-out/
 Thumbs.db
 .DS_Store
 *.log
+
+# Archive folders stay on the PC only
+archive/
