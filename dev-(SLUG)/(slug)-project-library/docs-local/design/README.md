@@ -1,6 +1,6 @@
 # design
 
-One folder per run: `app1`, `app5`, or a feature's short name. A run's folder is created by Step 12 and holds:
+One folder per run: `app1`, `app3`, or a feature's short name. A run's folder is created by Step 12 and holds:
 
 | File | What it is | Written by |
 |---|---|---|

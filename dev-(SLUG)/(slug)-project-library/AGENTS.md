@@ -6,14 +6,14 @@ This file adds the rules for this business's project library. It sits under the 
 
 The project library of {project-name} (`{slug}`). It holds every document, decision and PDLF record for the business's apps. It holds no application code. It is a public repository.
 
-The business has five apps (`spec-five-app-architecture-model.md` in `project-library-global`):
+The project's code repositories sit beside this library, and App 4 and App 5 sit elsewhere (`spec-five-app-architecture-model.md` in `project-library-global`):
 
 - `{slug}-app1`, App 1, the development workspace. All feature work happens here.
 - `{slug}-app2`, App 2, `master_template`, a clone of App 1's approved code.
 - `{slug}-app3`, App 3, `blank_client_template`, the client app every client instance runs.
-- `{slug}-app4`, the release image definition. A GitHub repository only, never an Anvil app.
-- `{slug}-app5`, App 5, the management app.
+- `{slug}-deploy`, the release image definition. A GitHub repository only, never an Anvil app.
 - App 4, each client's own instance: a container running the release image, on a Mybizz Hetzner application server, with its own database in Mybizz's Ubicloud service.
+- App 5, the management app, is its own project, `mb-5-mgmt`.
 
 ## Rules
 

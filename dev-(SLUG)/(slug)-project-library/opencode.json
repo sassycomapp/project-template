@@ -20,7 +20,7 @@
       "C:\\dev\\dev-{slug}\\{slug}-app1\\**": "allow",
       "C:\\dev\\dev-{slug}\\{slug}-app2\\**": "allow",
       "C:\\dev\\dev-{slug}\\{slug}-app3\\**": "allow",
-      "C:\\dev\\dev-{slug}\\{slug}-app5\\**": "allow"
+      "C:\\dev\\dev-{slug}\\{slug}-deploy\\**": "allow"
     }
   },
   "agent": {

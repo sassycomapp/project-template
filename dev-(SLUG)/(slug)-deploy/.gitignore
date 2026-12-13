@@ -1,5 +1,5 @@
 # This repository defines the release image. Nothing secret is ever committed:
-# every key reaches a container as an encrypted App Platform environment value.
+# every client's settings and keys are held on the Hetzner server only.
 
 # Secrets: never committed
 .env
