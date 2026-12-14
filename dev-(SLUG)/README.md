@@ -10,7 +10,6 @@ The folder of one Mybizz project. It holds the project's apps and its one projec
 | `{slug}-deploy` | The release image definition every client instance runs. A GitHub repository only, never an Anvil app. Public repository. |
 | `{slug}-project-library` | The project library: every document, decision and PDLF record for the whole project. Public repository. |
 | `wip` | David's personal working folder. Not part of the project and not a repository. |
-| `{slug}-project-context` | Present only during Step 11, for a business that brought its own material into PDLF: its existing project library, moved here whole, read-only, until Step 11 moves its documents into the project library and retires it. Never opened in OpenCode. |
 
 App 4, each client's own instance, runs in its own container on a Mybizz Hetzner application server, with its own database in Mybizz's Ubicloud service, and has no folder here. App 5, the management app, is its own project, `mb-5-mgmt`. Code and documentation are never mixed. No application is ever multi-tenant.
 
