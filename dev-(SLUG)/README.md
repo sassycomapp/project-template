@@ -11,6 +11,6 @@ The folder of one Mybizz project. It holds the project's apps and its one projec
 | `{slug}-project-library` | The project library: every document, decision and PDLF record for the whole project. Public repository. |
 | `wip` | David's personal working folder. Not part of the project and not a repository. |
 
-App 4, each client's own instance, runs in its own container on a Mybizz Hetzner application server, with its own database in Mybizz's Ubicloud service, and has no folder here. App 5, the management app, is its own project, `mb-5-mgmt`. Code and documentation are never mixed. No application is ever multi-tenant.
+App 4, each client's own instance, runs in its own container on a Mybizz Hetzner application server, with its own database in Mybizz's Ubicloud service, and has no folder here. Mgmt, the management app, is its own project, `mb-5-mgmt`. Code and documentation are never mixed. No application is ever multi-tenant.
 
 Every repository is public, so no secret, key or client data is ever committed to any of them. Keys live only in each app's `.env`, which is never committed.

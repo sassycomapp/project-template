@@ -44,7 +44,7 @@ The project's code repositories sit beside this library, and App 4 and App 5 sit
 | Everything a PDLF step produces | `pdlf-outputs\{step}\`, named `{slug}-{step}-{run}-{name}` |
 | Reports from skills outside PDLF | `reports-local\{family}\{skill}-{topic}-{yyyy-mm-dd}.md` |
 | The design system | `docs-local\DESIGN.md` |
-| Screen requirements | `ui\{package}\{FormName}\{FormName}-requirement.md` |
+| Screen requirements | The `screens.md` of the feature that owns the form, modelled on `docstd-screens-model` in `project-library-global` |
 
 ## Agent skills
 

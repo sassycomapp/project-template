@@ -7,7 +7,6 @@ The business's own working documents.
 | `GLOSSARY.md` | The domain glossary, shared by all the business's apps. | Step 16 |
 | `design\{run}\` | The design folder of one run: App 1, App 3 or a feature. | Steps 12 to 16 |
 | `reference-platform-research.md` | The reference platform's analysis, checked against its primary sources. Present only when a reference platform is used. | Step 12 |
-| `{slug}-schema-scope.md` | The tables and columns the application applies, from `authoritative-schema.md` in `project-library-global`. | Step 17 |
 | `schema-migration-log.md` | Every change to the data tables, in order. | Every step that changes the schema |
 | `strategy\` | Positioning and pricing. | David, with the agent |
 | `releases\v{n}\` | The documents of one release. | Phase F |

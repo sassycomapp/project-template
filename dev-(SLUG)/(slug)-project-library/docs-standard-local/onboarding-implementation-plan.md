@@ -5,7 +5,7 @@ title: "onboarding-implementation-plan"
 
 How a new client is set up: its container and database, its Cloudflare account and buckets, its Vault and its first-run setup.
 
-**Standard:** [[[default:specifications-global/spec-onboarding-implementation-plan]]](C:/dev/project-library-global/specifications-global/spec-onboarding-implementation-plan.md)
+**Standard:** [[[default:shared-features/shared-f-003/specification]]](C:/dev/project-library-global/shared-features/shared-f-003/specification.md)
 
 ## Provisioning
 
