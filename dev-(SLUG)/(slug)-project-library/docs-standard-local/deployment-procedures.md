@@ -9,7 +9,7 @@ How a release moves from App 1 through App 2 and the release image to the client
 
 ## Deployment Model
 
-Every release is staged: Mgmt's Release action verifies the release image's signature, then moves the test client instance to it by its digest, then 10% of client instances, then every client instance. Each stage passes its health check before the next starts; a failed health check rolls that stage back automatically, stops the release and messages Mybizz ([[[default:adr-global/adr-dependency-update-model|Dependency Update Model]]](C:/dev/project-library-global/adr-global/adr-dependency-update-model.md)).
+Every release is staged: Mgmt's Release action verifies the release image's signature, then moves the test client instance to it by its digest, then 10% of client instances, then every client instance. Each stage passes its health check before the next starts; a failed health check rolls every moved instance back automatically, stops the release and messages Mybizz ([[[default:adr-global/adr-dependency-update-model|Dependency Update Model]]](C:/dev/project-library-global/adr-global/adr-dependency-update-model.md)).
 
 ## Schema Migration
 
